@@ -1,0 +1,5 @@
+{
+  "name": "ImageAI",
+  "description": "A powerful AI image generation tool transforming your text descriptions into stunning visuals using Google Gemini models.",
+  "requestFramePermissions": []
+}
